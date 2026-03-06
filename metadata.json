@@ -1,0 +1,8 @@
+{
+  "name": "The Echo Hub Pro",
+  "description": "A serverless, offline-capable PWA for The Echo English Club featuring a dynamic tool hub with dual-theme support and category filtering.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
